@@ -5,7 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace DtoLibary.Models.Atribute
+namespace DtoMeatDelivery.Models.Atribute
 {
     internal class ImgCheck : ValidationAttribute
     {

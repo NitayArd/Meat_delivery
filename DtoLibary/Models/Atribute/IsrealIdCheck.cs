@@ -5,7 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace DtoLibary.Models.Atribute
+namespace DtoMeatDelivery.Models.Atribute
 {
     public class IsrealIdCheck: ValidationAttribute
     {

@@ -1,6 +1,6 @@
-﻿namespace DtoLibary
+﻿namespace DtoMeatDelivery
 {
-    internal class Category
+    public class Category
     {
     }
 }

@@ -5,7 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace DtoLibary
+namespace DtoMeatDelivery
 {
     public class Order
     {
@@ -18,7 +18,11 @@ namespace DtoLibary
         public bool OrderStatusprovided { get; set; }
         [Required(ErrorMessage = "Field must be filled.")]
         public string UserId { get; set; }
+        [Required(ErrorMessage = "Field must be filled.")]
+        public bool OrderStatusPayment { get; set; }
         
+
+
 
     }
 }

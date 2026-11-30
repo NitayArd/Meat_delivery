@@ -4,11 +4,16 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace DtoLibary
+namespace DtoMeatDelivery
 {
-    internal class ProductCatalogViewModel
+    public class ProductCatalogViewModel
     {
-        List<Product> Products { get; set; }
-        List<Category> Categories { get; set; }
+        public List<Product> Products { get; set; }
+        public List<Categorie> Categories { get; set; }
+
+        public int currentCatgoryId { get; set; }   
+        public int page { get; set; }
+        public int productsPerPage { get; set; }
+        public int PagesCount { get; set; }
     }
 }

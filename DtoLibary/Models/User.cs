@@ -4,9 +4,9 @@ using System.ComponentModel.DataAnnotations;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using DtoLibary.Models.Atribute;
+using DtoMeatDelivery.Models.Atribute;
 
-namespace DtoLibary
+namespace DtoMeatDelivery
 {
     public class User
     {

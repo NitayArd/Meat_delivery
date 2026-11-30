@@ -2,18 +2,20 @@
 using System.Collections;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
+using System.Data;
 using System.Diagnostics;
 using System.Security.Cryptography;
 using System.Threading;
 using System.Threading.Channels;
 using System.Threading.Tasks;
-using DtoLibary.Models;
+using DtoMeatDelivery;
+using DtoMeatDelivery.Models;
 
 namespace Test_project
 {
     internal class Program
     {
-        
+
         private static async Task PrepareCofeeAsync()
         {
             Console.WriteLine("Add water");
@@ -32,7 +34,7 @@ namespace Test_project
         {
             for (int i = 1; i <= count; i++)
                 Console.WriteLine("Put bread into the toaster");
-                Console.WriteLine("Turn on the toaster");
+            Console.WriteLine("Turn on the toaster");
             Console.WriteLine("Start toasting");
             await Task.Delay(8000);
             Console.WriteLine("Toasts popped out ");
@@ -46,9 +48,9 @@ namespace Test_project
             Console.WriteLine("Heating a pan");
             await Task.Delay(1000);
             Console.WriteLine("Pour oil into the pan.");
-        for (int i = 1; i <= count; i++)
+            for (int i = 1; i <= count; i++)
                 Console.WriteLine("Break the egg into pan");
-            Console.WriteLine("Frying eggs") ;
+            Console.WriteLine("Frying eggs");
             await Task.Delay(7000);
             Console.WriteLine("Put eggs on a plate");
             Console.WriteLine("Fried eggs are ready");
@@ -61,7 +63,7 @@ namespace Test_project
             Console.WriteLine("Start making cofee");
             Task coffe = PrepareCofeeAsync();
             Console.WriteLine("Start making toasts");
-            Task  toas = PrepareToastAsync(2);
+            Task toas = PrepareToastAsync(2);
             Console.WriteLine("Start making eggs");
             Task aggs = PrepareAggsAsnyc(2);
             await Task.WhenAll(coffe, toas, aggs);
@@ -72,18 +74,18 @@ namespace Test_project
 
         static void Main(string[] args)
         {
-            TestModel();
+            TestCreateUser();
 
             Console.ReadLine();
         }
-            static async Task MainAsync(string[] args)
+        static async Task MainAsync(string[] args)
         {
             //GetBreakFastAsync();
-          
+
 
         }
 
-        static void TestModel()
+        /*static void TestModel()
         {
             User user = new User
             {
@@ -111,7 +113,35 @@ namespace Test_project
                     Console.WriteLine($"- {validationResult.ErrorMessage}");
                 }
             }
+        }*/
+        static void TestDbContext()
+        {
+            IDBcontext dbContext = new DbContext();
+            dbContext.OpenConnection();
+            dbContext.ChangeData("Update [User] set UserName='Nitay' where UserId='1'");
+            dbContext.CloseConnection();
+        }
+
+        static void TestCreateUser()
+        {
+            DbContext dbContext = new DbContext();
+            dbContext.OpenConnection();
+            string sql = "select * from [User]";
+            IDataReader reader = dbContext.Select(sql);
+            List<User> users = new List<User>();
+            UOWModelCreators uOWModelCreators = new UOWModelCreators();
+            while (reader.Read() == true)
+            {
+                User user = uOWModelCreators.UserCreator.CreateModel(reader);
+                users.Add(user);
+            }
+            dbContext.CloseConnection();
+            foreach (User user in users)
+            {
+                Console.WriteLine($" UserName: {user.UserName} UserPassword: {user.UserPassword}");
+            }
         }
     }
-    
 }
+           
+

@@ -1,4 +1,4 @@
-﻿using DtoLibary.Models.Atribute;
+﻿using DtoMeatDelivery.Models.Atribute;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
@@ -6,15 +6,17 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace DtoLibary
+namespace DtoMeatDelivery
 {
-    public class Categories
+    public class Categorie
     {
-        public int CategoriesId { get; set; }
+        public int CategorieId { get; set; }
+
         [Required(ErrorMessage = "Field must be filled.")]
-        public string CategoriesName { get; set; }
+        public string CategorieName { get; set; }
         [Required(ErrorMessage = "Field must be filled.")]
         [ImgCheck(ErrorMessage = "Your Image is invalid.")]
-        public string CategoriesImage { get; set; }
+        public string CategorieImage { get; set; }
+        
     }
 }

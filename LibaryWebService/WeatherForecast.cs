@@ -1,4 +1,4 @@
-namespace LibaryWebService
+namespace MeatDeliveryWebService
 {
     public class WeatherForecast
     {

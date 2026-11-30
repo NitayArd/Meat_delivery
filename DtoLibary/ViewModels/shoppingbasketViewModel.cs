@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace DtoLibary.ViewModels
+namespace DtoMeatDelivery.ViewModels
 {
     internal class shoppingbasketViewModel
     {

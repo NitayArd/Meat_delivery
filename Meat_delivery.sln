@@ -5,9 +5,9 @@ VisualStudioVersion = 17.14.36915.13
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test_project", "Test_project\Test_project.csproj", "{95D96C33-9114-4F04-9D4E-7D5264465D0C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DtoLibary", "DtoLibary\DtoLibary.csproj", "{FCC19B21-7160-4EB9-9C1C-D714C14C7E9E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DtoMeatDelivery", "DtoLibary\DtoMeatDelivery.csproj", "{FCC19B21-7160-4EB9-9C1C-D714C14C7E9E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibaryWebService", "LibaryWebService\LibaryWebService.csproj", "{3DDCE061-9210-4CF7-B817-95C1D79BE63A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MeatDeliveryWebService", "LibaryWebService\MeatDeliveryWebService.csproj", "{3DDCE061-9210-4CF7-B817-95C1D79BE63A}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

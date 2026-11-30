@@ -4,16 +4,16 @@ using System.ComponentModel.DataAnnotations;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using DtoLibary.Models.Atribute;
+using DtoMeatDelivery.Models.Atribute;
 
-namespace DtoLibary
+namespace DtoMeatDelivery
 {
     public class Product
     {
         
         public int ProductId { get; set; }
         [Required(ErrorMessage = "Field must be filled." )]
-        [RegularExpression(@"^[A-Z] [a-z]+$", ErrorMessage = "The product name can only contain English letters.")]
+        [RegularExpression(@"^[A-Z][a-z]+$", ErrorMessage = "The product name can only contain English letters.")]
         public string ProductName { get; set; }
 
         [Required(ErrorMessage = "Field must be filled.")]

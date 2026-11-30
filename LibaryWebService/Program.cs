@@ -1,5 +1,5 @@
 
-namespace LibaryWebService
+namespace MeatDeliveryWebService
 {
     public class Program
     {

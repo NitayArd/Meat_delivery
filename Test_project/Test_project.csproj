@@ -8,7 +8,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\DtoLibary\DtoLibary.csproj" />
+    <ProjectReference Include="..\DtoLibary\DtoMeatDelivery.csproj" />
+    <ProjectReference Include="..\LibaryWebService\MeatDeliveryWebService.csproj" />
   </ItemGroup>
 
 </Project>
